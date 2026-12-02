@@ -28,6 +28,12 @@ Check it out in a fancier way here: https://francoatmega.github.io/historical-co
 
 - [PRIMES is in P [2002]](./Cryptography/PRIMES%20is%20in%20P.pdf): A significant result in computational complexity theory, demonstrating that primality testing can be performed efficiently.
 
+## Information Theory 📡
+
+- [A Mathematical Theory of Communication [1948]](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x): Claude Shannon's groundbreaking paper that founded information theory, defining entropy as a measure of information and establishing the "bit" as its fundamental unit.
+
+- [Error Detecting and Error Correcting Codes [1950]](https://doi.org/10.1002/j.1538-7305.1950.tb00463.x): Richard Hamming's seminal paper introducing Hamming codes and Hamming distance, laying the foundation for error detection and correction in digital communication and storage.
+
 ## AI 🤖
 
 - [A Logical Calculus of the Ideas Immanent in Nervous Activity [1943]](./AI/A%20logical%20calculus%20of%20the%20ideas%20immanent%20in%20nervous%20activity.pdf): Warren McCulloch and Walter Pitts' influential paper presenting a logical model of neural activity, laying the foundation for artificial neural networks.
