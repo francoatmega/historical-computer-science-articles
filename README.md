@@ -24,13 +24,19 @@ Check it out in a fancier way here: https://francoatmega.github.io/historical-co
 
 - [A Method for Obtaining Digital Signatures and Public-Key Cryptosystems [1978]](./Cryptography/A%20Method%20for%20Obtaining%20Digital%20Signatures%20and%20Public-Key%20Cryptosystems.pdf): Ron Rivest, Adi Shamir, and Leonard Adleman’s groundbreaking paper introduced the RSA cryptosystem, establishing a practical method for secure public-key cryptography and digital signatures.
 
+- [Algorithms for Quantum Computation: Discrete Logarithms and Factoring [1994]](https://doi.org/10.1109/SFCS.1994.365700): Peter Shor's landmark paper showing that quantum computers could factor integers and compute discrete logarithms efficiently, threatening RSA and turning quantum computing into a serious field.
+
 - [PRIMES is in P [2002]](./Cryptography/PRIMES%20is%20in%20P.pdf): A significant result in computational complexity theory, demonstrating that primality testing can be performed efficiently.
 
 ## AI 🤖
 
 - [A Logical Calculus of the Ideas Immanent in Nervous Activity [1943]](./AI/A%20logical%20calculus%20of%20the%20ideas%20immanent%20in%20nervous%20activity.pdf): Warren McCulloch and Walter Pitts' influential paper presenting a logical model of neural activity, laying the foundation for artificial neural networks.
 
+- [Computing Machinery and Intelligence [1950]](https://doi.org/10.1093/mind/LIX.236.433): Alan Turing's seminal paper proposing the Imitation Game, later known as the Turing test, and framing the question of whether machines can think.
+
 - [Automatic Recognition of Spoken Digits [1952]](https://doi.org/10.1121/1.1906946): K. H. Davis, R. Biddulph, and S. Balashek's Bell Labs paper describing "Audrey", the first automatic speech recognition (speech-to-text) system, which recognized spoken digits from a single speaker with 97–99% accuracy.
+
+- [Learning Representations by Back-Propagating Errors [1986]](https://doi.org/10.1038/323533a0): David Rumelhart, Geoffrey Hinton, and Ronald Williams' influential paper that made backpropagation the standard method for training neural networks.
 
 - [Attention Is All You Need [2017]](./AI/Attention%20Is%20All%20You%20Need.pdf): Vaswani et al.'s seminal paper introducing the Transformer architecture, which revolutionized Natural Language Processing (NLP) by replacing recurrent networks with self-attention mechanisms.
 
@@ -66,6 +72,9 @@ Check it out in a fancier way here: https://francoatmega.github.io/historical-co
 
 ## Algorithms ⚙️
 
+- **[On Computable Numbers, with an Application to the Entscheidungsproblem [1936]](https://doi.org/10.1112/plms/s2-42.1.230)**:  
+  Alan Turing’s foundational paper introducing the **Turing machine** and proving that some problems **cannot be computed at all**.
+
 - **[Algorithm 64 - Quicksort [1961]](./Algorithms/Algorithm%2064%20-%20Quicksort.pdf)**:  
   C.A.R. Hoare introduces **Quicksort**, a fast and elegant **divide-and-conquer** sorting algorithm with an average **O(n log n)** complexity.
 
@@ -77,6 +86,9 @@ Check it out in a fancier way here: https://francoatmega.github.io/historical-co
 - Working On 🚧
 
 ## Computer Graphics 🎨
+
+- **[Sketchpad, a Man-Machine Graphical Communication System [1963]](http://hdl.handle.net/1721.1/14979)**:  
+  Ivan Sutherland’s **PhD thesis** introducing **Sketchpad**, the beginning of **graphical user interfaces** and **interactive computer graphics**.
 
 - **[A Survey of Texture Mapping [1985]](./Computer%20Graphics/A%20Survey%20of%20Texture%20Mapping.pdf)**:  
   Paul Heckbert’s **groundbreaking** work on **texture mapping**, a key technique that revolutionized **realistic 3D graphics**.
