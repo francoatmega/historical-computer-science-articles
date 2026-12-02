@@ -30,6 +30,8 @@ Check it out in a fancier way here: https://francoatmega.github.io/historical-co
 
 - [A Logical Calculus of the Ideas Immanent in Nervous Activity [1943]](./AI/A%20logical%20calculus%20of%20the%20ideas%20immanent%20in%20nervous%20activity.pdf): Warren McCulloch and Walter Pitts' influential paper presenting a logical model of neural activity, laying the foundation for artificial neural networks.
 
+- [Automatic Recognition of Spoken Digits [1952]](https://doi.org/10.1121/1.1906946): K. H. Davis, R. Biddulph, and S. Balashek's Bell Labs paper describing "Audrey", the first automatic speech recognition (speech-to-text) system, which recognized spoken digits from a single speaker with 97–99% accuracy.
+
 - [Attention Is All You Need [2017]](./AI/Attention%20Is%20All%20You%20Need.pdf): Vaswani et al.'s seminal paper introducing the Transformer architecture, which revolutionized Natural Language Processing (NLP) by replacing recurrent networks with self-attention mechanisms.
 
 - [Improving Language Understanding by Generative Pre-Training [2018]](./AI/Improving%20Language%20Understanding%20by%20Generative%20Pre-Training.pdf): Radford et al.'s foundational work introducing the Generative Pre-trained Transformer (GPT) model, demonstrating the power of large-scale unsupervised pre-training for natural language tasks.
